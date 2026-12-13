@@ -50,6 +50,20 @@ def make_report(analysis, history, scores):
 4. 자소서와 답변이 어긋난 부분 (있다면)"""
     return avg, ask_llm(system, user, max_tokens=2000)
 
+def panel_meeting(analysis, history, avg):
+    system = "너는 면접관 3명(천사 팀장, 냉철한 현업 팀장, 압박 임원)의 합격 회의를 대본으로 써주는 작가야."
+    user = f"""[사전 분석]\n{json.dumps(analysis, ensure_ascii=False)}
+[면접 대화]\n{history}
+[평균 점수]\n{avg}
+
+아래 형식으로 작성:
+😇 천사 팀장: (격려 중심 평가 2문장)
+😐 냉철한 현업 팀장: (근거 중심 평가 2문장)
+😈 압박 임원: (날카로운 평가 2문장)
+⚖️ 최종 결정: 합격 / 보류 / 탈락 중 하나 + 한 줄 사유
+세 사람의 의견이 일부러 엇갈리게 써줘. 인신공격은 금지."""
+    return ask_llm(system, user, max_tokens=1500)
+
 def main():
     job = open("sample_job.txt", encoding="utf-8").read()
     resume = open("sample_resume.txt", encoding="utf-8").read()
