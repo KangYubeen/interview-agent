@@ -14,11 +14,13 @@
 
 > 출처: [잡플래닛, 2025년 취업 난이도 설문조사](https://www.jobplanet.co.kr/contents/news-7911) · [뉴닉, 생각만 해도 막막한 취업・이직 준비](https://newneek.co/@newneek/article/30277)
 
-<img width="1179" height="1319" alt="image" src="https://github.com/user-attachments/assets/62a2765b-ea9d-4a5c-a14d-6fee827ff0fb" />
-<img width="1179" height="1321" alt="image" src="https://github.com/user-attachments/assets/2b2612b6-8a9c-4104-adad-5fc3d5dd0bff" />
-<img width="1179" height="1236" alt="image" src="https://github.com/user-attachments/assets/77745788-d9de-4125-b997-690d95b7efd0" />
-<img width="1179" height="1300" alt="image" src="https://github.com/user-attachments/assets/fd78d7a9-ba24-4946-a337-9c6004b54282" />
+## 실행 화면
 
+| 시작 화면 | 면접 진행 (꼬리질문 · 평가자 Agent) |
+|:---:|:---:|
+| <img width="400" alt="시작 화면" src="https://github.com/user-attachments/assets/62a2765b-ea9d-4a5c-a14d-6fee827ff0fb" /> | <img width="400" alt="면접 진행 화면" src="https://github.com/user-attachments/assets/2b2612b6-8a9c-4104-adad-5fc3d5dd0bff" /> |
+| **면접 리포트 (점수 · STAR · 총평)** | **Before / After · 합격 회의** |
+| <img width="400" alt="면접 리포트 화면" src="https://github.com/user-attachments/assets/77745788-d9de-4125-b997-690d95b7efd0" /> | <img width="400" alt="Before After와 합격 회의 화면" src="https://github.com/user-attachments/assets/fd78d7a9-ba24-4946-a337-9c6004b54282" /> |
 
 ## 주요 기능
 - **공고·자소서 분석**: 요구 역량과 내 경험을 비교해 강점, 약점, 면접 질문 주제를 뽑습니다.
